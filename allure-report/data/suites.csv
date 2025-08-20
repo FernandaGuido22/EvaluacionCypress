@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","20961","Compra exitosa","","Wed Aug 20 12:21:43 ART 2025","passed","Wed Aug 20 12:22:04 ART 2025","","Pruebas de Compras","Pruebas de Compras","Compra exitosa"
+"","7490","Login error usuario inexistente","","Wed Aug 20 12:21:29 ART 2025","passed","Wed Aug 20 12:21:37 ART 2025","","Pruebas de login","Pruebas de login","Login error usuario inexistente"
+"","12697","Loginexitoso","","Wed Aug 20 12:21:16 ART 2025","passed","Wed Aug 20 12:21:29 ART 2025","","Pruebas de login","Pruebas de login","Loginexitoso"
+"","20654","Registroexitoso","","Wed Aug 20 12:20:31 ART 2025","passed","Wed Aug 20 12:20:52 ART 2025","","Pruebas de registro","Pruebas de registro","Registroexitoso"
+"","9223","Registro error usuario existente","","Wed Aug 20 12:20:52 ART 2025","passed","Wed Aug 20 12:21:01 ART 2025","","Pruebas de registro","Pruebas de registro","Registro error usuario existente"

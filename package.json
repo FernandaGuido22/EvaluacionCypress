@@ -1,0 +1,20 @@
+{
+  "name": "evaluacioncypress",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+     "cy:run": "npx cypress run --browser chrome --headed --spec cypress/e2e/Registro.cy.js,cypress/e2e/Login.cy.js,cypress/e2e/Compras.cy.js --reporter mocha-allure-reporter",
+     "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "allure-commandline": "^2.34.1",
+    "cypress": "^14.5.4",
+    "mocha-allure-reporter": "^1.4.0"
+  }
+}

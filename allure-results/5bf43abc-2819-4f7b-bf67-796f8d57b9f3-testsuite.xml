@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755703303516' stop='1755703324477'>
+    <name>Pruebas de Compras</name>
+    <title>Pruebas de Compras</title>
+    <test-cases>
+        <test-case start='1755703303516' status='passed' stop='1755703324477'>
+            <name>Compra exitosa</name>
+            <title>Compra exitosa</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>
